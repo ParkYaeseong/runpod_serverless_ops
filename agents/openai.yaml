@@ -1,0 +1,4 @@
+interface:
+  display_name: "RunPod Serverless Ops"
+  short_description: "RunPod serverless setup and deployment playbook"
+  default_prompt: "Provide a concise, step-by-step RunPod serverless setup/deploy plan (Docker build/push, endpoint config, PV/cache, GPU/timeout choices, validation)."
